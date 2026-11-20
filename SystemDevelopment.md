@@ -1,7 +1,7 @@
 # Systemsengineering
 - [Systemsengineering](#systemsengineering)
   - [Intro](#intro)
-  - [Full path](#full-path)
+  - [Full path - from Idea until a product is born](#full-path---from-idea-until-a-product-is-born)
   - [V-Model - and everything what is constructed around.](#v-model---and-everything-what-is-constructed-around)
   - [Lean - Agile! - does not mean: hands on.](#lean---agile---does-not-mean-hands-on)
   - [Project Setup - a masterpiece not only from technical side.](#project-setup---a-masterpiece-not-only-from-technical-side)
@@ -12,9 +12,13 @@
     - [Logic Model - a way to describe interactions between logical components](#logic-model---a-way-to-describe-interactions-between-logical-components)
 
 ## Intro
-## Full path
+ICOSE
+"Systems Engineering is an interdisciplinary approach and means to enable the realization of successful systems by defining customer needs and required functionality early in the development cycle, documenting requirements, and proceeding with design synthesis, system validation, and life-cycle support."
+A sentece which 
+## Full path - from Idea until a product is born
 Antoine de Saint-Exupéry:
 “If you want to build a ship, don't gather people to collect wood and assign them tasks, but rather inspire them to long for the endless vastness of the ocean.”
+
 ## V-Model - and everything what is constructed around.
 ## Lean - Agile! - does not mean: hands on.
 ## Project Setup - a masterpiece not only from technical side.
