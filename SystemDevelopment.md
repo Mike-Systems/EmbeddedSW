@@ -13,6 +13,8 @@
 
 ## Intro
 ## Full path
+Antoine de Saint-Exupéry:
+“If you want to build a ship, don't gather people to collect wood and assign them tasks, but rather inspire them to long for the endless vastness of the ocean.”
 ## V-Model - and everything what is constructed around.
 ## Lean - Agile! - does not mean: hands on.
 ## Project Setup - a masterpiece not only from technical side.
