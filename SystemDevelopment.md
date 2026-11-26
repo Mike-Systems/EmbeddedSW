@@ -2,6 +2,7 @@
 - [Systemsengineering](#systemsengineering)
   - [Intro](#intro)
   - [Full path - from the Idea until a product is on market](#full-path---from-the-idea-until-a-product-is-on-market)
+    - [Beginning with Considerations](#beginning-with-considerations)
   - [V-Model -  An Evergreen and everything what is constructed around.](#v-model----an-evergreen-and-everything-what-is-constructed-around)
   - [Lean - Agile! - does not mean: hands on.](#lean---agile---does-not-mean-hands-on)
   - [Project Setup - a masterpiece not only from technical side.](#project-setup---a-masterpiece-not-only-from-technical-side)
@@ -20,6 +21,12 @@ Antoine de Saint-Exupéry:
 “If you want to build a ship, don't gather people to collect wood and assign them tasks, but rather inspire them to long for the endless vastness of the ocean.”
 When was the last project you have started? What was your first thoughts? Consider all the decissions and updates during this statrting process. Remember the the team members, which started with you for the long journey from Idea to product ready for market.
 Who made the decissions? What are your lessons learned about the decissions? Did you reach the added value for your product finally?
+### Beginning with Considerations
+- Use Case and Business Case
+- Defining Stakeholder Requirements
+- Requirement Elicitation
+- Regulatories
+- Architecture - Design
 
 
 ## V-Model -  An Evergreen and everything what is constructed around.
